@@ -1,6 +1,6 @@
 # homebrew-tap
 
-Official Homebrew tap for [`nouoxu`](https://github.com/nouoxu) standalone desktop apps (`prompt`, `forge`) and CLI tools (`xum`, `prompt`).
+Official Homebrew tap for [`nouoxu`](https://github.com/nouoxu) standalone desktop apps (Casks: `prompt`, `forge`, `horizon`, `xubox`) and CLI tools (Formulas: `prompt`, `forge`, `horizon`, `xubox`, `xum`, `nexus`).
 
 ## Desktop Apps (Casks — Recommended on macOS)
 
@@ -28,34 +28,41 @@ brew install --cask nouoxu/tap/forge
 - **Source**: [`nouoxu/forge`](https://github.com/nouoxu/forge)
 - **Verification**: Verified against release `SHA256SUMS.txt` at [`nouoxu/forge/releases`](https://github.com/nouoxu/forge/releases)
 
+### `horizon` — 澄界 Horizon Desktop Web Browser (`Horizon.app`)
+
+```sh
+brew install --cask nouoxu/tap/horizon
+```
+
+- **App**: `/Applications/Horizon.app` (also links `horizon` CLI command)
+- **Website**: [`horizon.xulang.org`](https://horizon.xulang.org)
+- **Source**: [`nouoxu/horizon`](https://github.com/nouoxu/horizon)
+- **Verification**: Verified against release `SHA256SUMS.txt` at [`nouoxu/horizon/releases`](https://github.com/nouoxu/horizon/releases)
+
+### `xubox` — XuBox Container Engine Desktop App (`XuBox.app`)
+
+```sh
+brew install --cask nouoxu/tap/xubox
+```
+
+- **App**: `/Applications/XuBox.app` (also links `XuBox` CLI command)
+- **Website**: [`xubox.xulang.org`](https://xubox.xulang.org)
+- **Source**: [`nouoxu/xubox`](https://github.com/nouoxu/xubox)
+- **Verification**: Verified against release `SHA256SUMS.txt` at [`nouoxu/xubox/releases`](https://github.com/nouoxu/xubox/releases)
+
 ## Formulas (CLI Tools)
 
-### `xum` — GPU-First Multi-Core Media & AI Engine
+| Formula | Version | Install | Source |
+| :--- | :--- | :--- | :--- |
+| `prompt` | `0.3.0` | `brew install nouoxu/tap/prompt` | [`nouoxu/prompt`](https://github.com/nouoxu/prompt) |
+| `forge` | `0.3.0` | `brew install nouoxu/tap/forge` | [`nouoxu/forge`](https://github.com/nouoxu/forge) |
+| `horizon` | `0.21.1` | `brew install nouoxu/tap/horizon` | [`nouoxu/horizon`](https://github.com/nouoxu/horizon) |
+| `xubox` | `0.3.5` | `brew install nouoxu/tap/xubox` | [`nouoxu/xubox`](https://github.com/nouoxu/xubox) |
+| `xum` | `0.4.0` | `brew install nouoxu/tap/xum` | [`nouoxu/xum`](https://github.com/nouoxu/xum) |
+| `nexus` | `0.3.0` | `brew install nouoxu/tap/nexus` | [`nouoxu/nexus`](https://github.com/nouoxu/nexus) |
 
-```sh
-brew install nouoxu/tap/xum
-xum --version
-xum doctor
-```
-
-- **Source**: [`nouoxu/xum`](https://github.com/nouoxu/xum)
-- **Platforms**: macOS (`arm64` / `x64`), Linux (`arm64` / `x64`)
-- **Verification**: Verified against release `SHA256SUMS` at [`nouoxu/xum/releases`](https://github.com/nouoxu/xum/releases)
-
-### `prompt` (CLI-only formula for Linux / headless)
-
-```sh
-brew install nouoxu/tap/prompt
-prompt --version
-prompt --smoke
-xush --version
-```
-
-- **Commands included**: `prompt`, `xush` (with bundled `assets/` fonts/icons and default `config.xun`)
-- **License**: MIT License
-- **Website**: [`prompt.xulang.org`](https://prompt.xulang.org)
-- **Source**: [`nouoxu/prompt`](https://github.com/nouoxu/prompt)
-- **Platforms**: macOS (`arm64` / `x64`), Linux (`arm64` / `x64`)
+- All formulas support macOS (`arm64` / `x64`) and Linux (`arm64` / `x64`) with real SHA-256 digests verified against each release's `SHA256SUMS` or `SHA256SUMS.txt`.
+- [`nouoxu/xullm`](https://github.com/nouoxu/xullm) releases currently ship 3 targets (`macos-arm64`, `linux-x64`, `windows-x64`) and are available directly from [GitHub Releases](https://github.com/nouoxu/xullm/releases).
 
 ## Release Sync Automation (`scripts/sync_release.py`)
 
