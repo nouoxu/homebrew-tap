@@ -4,30 +4,30 @@
 class Prompt < Formula
   desc "Pure-Xu GPU/framebuffer terminal emulator, DEC VT500 engine, and xush shell"
   homepage "https://prompt.xulang.org"
-  version "0.3.0"
+  version "0.3.3"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/nouoxu/prompt/releases/download/v0.3.0/prompt-0.3.0-macos-arm64.tar.gz"
-      sha256 "4913679d0ae35ab6396f728733e162999e3172a1adaf67f7931d23bec05985fb"
+      url "https://github.com/nouoxu/prompt/releases/download/v0.3.3/prompt-0.3.3-macos-arm64.tar.gz"
+      sha256 "c9d24009adb67a17e6f65cd3eb9c5d3485ee9e9baaeef88482f01940537513b8"
     end
 
     on_intel do
-      url "https://github.com/nouoxu/prompt/releases/download/v0.3.0/prompt-0.3.0-macos-x64.tar.gz"
-      sha256 "da627342cbc463c3f7149c96658c9d3f6115902cb738103186a3e81f018a6ae7"
+      url "https://github.com/nouoxu/prompt/releases/download/v0.3.3/prompt-0.3.3-macos-x64.tar.gz"
+      sha256 "0f77cd77bb7401db0456c511f1e92e17456d7eb61769427bded16ef1d7436446"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/nouoxu/prompt/releases/download/v0.3.0/prompt-0.3.0-linux-arm64.tar.gz"
-      sha256 "3bce6c3fb48b270219ea26f831f3c97a56d858b96b1619ba7941936fd4b028c6"
+      url "https://github.com/nouoxu/prompt/releases/download/v0.3.3/prompt-0.3.3-linux-arm64.tar.gz"
+      sha256 "2536f4319beb9897e29869bace1c9e92fbd16150ca8b83eaa1d4240974d383e0"
     end
 
     on_intel do
-      url "https://github.com/nouoxu/prompt/releases/download/v0.3.0/prompt-0.3.0-linux-x64.tar.gz"
-      sha256 "8926226a4b79a18b9a8e079dcd7d3e22c8a58165f5eda68e6583fffde46bf07b"
+      url "https://github.com/nouoxu/prompt/releases/download/v0.3.3/prompt-0.3.3-linux-x64.tar.gz"
+      sha256 "1f10613905120427cdbed1403cb15afad94defc318c199cc0c888b6bb4e569a9"
     end
   end
 
