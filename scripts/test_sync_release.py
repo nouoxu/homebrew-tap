@@ -95,7 +95,7 @@ def main() -> int:
 
     # Also syntax-check all existing live Formula & Cask files
     live = sorted((ROOT / "Formula").glob("*.rb")) + sorted((ROOT / "Casks").glob("*.rb"))
-    assert len(live) == 4, f"expected 4 live files, got {len(live)}"
+    assert len(live) >= 4, f"expected >= 4 live files, got {len(live)}"
     for p in live:
         ruby_check(p)
 

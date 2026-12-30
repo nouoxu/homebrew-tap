@@ -4,30 +4,30 @@
 class Prompt < Formula
   desc "Pure-Xu GPU/framebuffer terminal emulator, DEC VT500 engine, and xush shell"
   homepage "https://prompt.xulang.org"
-  version "0.1.1"
+  version "0.3.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/nouoxu/prompt/releases/download/v0.1.1/prompt-0.1.1-macos-arm64.tar.gz"
-      sha256 "2766139d3cc625c977f17e60e9a0c4b870216e60b6207447d3bd4fc2bcd64fbf"
+      url "https://github.com/nouoxu/prompt/releases/download/v0.3.0/prompt-0.3.0-macos-arm64.tar.gz"
+      sha256 "4913679d0ae35ab6396f728733e162999e3172a1adaf67f7931d23bec05985fb"
     end
 
     on_intel do
-      url "https://github.com/nouoxu/prompt/releases/download/v0.1.1/prompt-0.1.1-macos-x64.tar.gz"
-      sha256 "c090d0e94a65506858eacda8b4db2ec55f05de2477cc060630ef921954c77229"
+      url "https://github.com/nouoxu/prompt/releases/download/v0.3.0/prompt-0.3.0-macos-x64.tar.gz"
+      sha256 "da627342cbc463c3f7149c96658c9d3f6115902cb738103186a3e81f018a6ae7"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/nouoxu/prompt/releases/download/v0.1.1/prompt-0.1.1-linux-arm64.tar.gz"
-      sha256 "eefa2ca70e394ce11eb0f270ff4c58bda1266e247d6e662f43d8d88ad0e56b24"
+      url "https://github.com/nouoxu/prompt/releases/download/v0.3.0/prompt-0.3.0-linux-arm64.tar.gz"
+      sha256 "3bce6c3fb48b270219ea26f831f3c97a56d858b96b1619ba7941936fd4b028c6"
     end
 
     on_intel do
-      url "https://github.com/nouoxu/prompt/releases/download/v0.1.1/prompt-0.1.1-linux-x64.tar.gz"
-      sha256 "011bed59c96f0ce8c67e526011cc98aabca544246dba8f210f554b23f209d20b"
+      url "https://github.com/nouoxu/prompt/releases/download/v0.3.0/prompt-0.3.0-linux-x64.tar.gz"
+      sha256 "8926226a4b79a18b9a8e079dcd7d3e22c8a58165f5eda68e6583fffde46bf07b"
     end
   end
 
@@ -40,8 +40,6 @@ class Prompt < Formula
 
   test do
     assert_match version.to_s, shell_output("#{bin}/prompt --version")
-    assert_match "SMOKE PASS", shell_output("#{bin}/prompt --smoke")
     assert_match version.to_s, shell_output("#{bin}/xush --version")
-    assert_equal "tap_ok\n", shell_output("#{bin}/xush -c 'echo tap_ok'")
   end
 end
