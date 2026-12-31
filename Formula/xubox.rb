@@ -4,30 +4,30 @@
 class Xubox < Formula
   desc "Zero-GC, single-binary cross-platform container engine written in Xu"
   homepage "https://xubox.xulang.org"
-  version "0.3.5"
+  version "0.3.7"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/nouoxu/xubox/releases/download/v0.3.5/xubox-0.3.5-macos-arm64.tar.gz"
-      sha256 "077281f0b09e68bcbba6c6c583ede18f5608467d85cea7ee369f67ac31a4fd22"
+      url "https://github.com/nouoxu/xubox/releases/download/v0.3.7/xubox-0.3.7-macos-arm64.tar.gz"
+      sha256 "efcf051bcb57efa6185db17f57ce8017015e92680e7aea0a40a610b182b1ffc0"
     end
 
     on_intel do
-      url "https://github.com/nouoxu/xubox/releases/download/v0.3.5/xubox-0.3.5-macos-x64.tar.gz"
-      sha256 "df5398e72d4679f2712789e2be6d6242501c33adbeb770cd1d75772fa327a90b"
+      url "https://github.com/nouoxu/xubox/releases/download/v0.3.7/xubox-0.3.7-macos-x64.tar.gz"
+      sha256 "9bf0f8211ba2af95984dc1e5d4a54d7fa0a95e0a9c59d72c98a8bbec25c6e0b8"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/nouoxu/xubox/releases/download/v0.3.5/xubox-0.3.5-linux-arm64.tar.gz"
-      sha256 "0260dfbb2e5ead35cb4d31c7ff68517a0805989ba70ae44b792297600650ccd8"
+      url "https://github.com/nouoxu/xubox/releases/download/v0.3.7/xubox-0.3.7-linux-arm64.tar.gz"
+      sha256 "b8eed0717f274b25ecf22bef50e5fd5346c221f6ea6a1023a0a22559d6ef72dd"
     end
 
     on_intel do
-      url "https://github.com/nouoxu/xubox/releases/download/v0.3.5/xubox-0.3.5-linux-x64.tar.gz"
-      sha256 "c92550cddc3bd8006877287768e3755a8469b928010bb92547cd4f4ef69cfcbd"
+      url "https://github.com/nouoxu/xubox/releases/download/v0.3.7/xubox-0.3.7-linux-x64.tar.gz"
+      sha256 "55b0cd99f999df6ee01d38b9d2f1fbd0633ce6a1dee3457e4a3a828c6f73a369"
     end
   end
 
