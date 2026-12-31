@@ -4,30 +4,30 @@
 class Forge < Formula
   desc "Pure-Xu cross-platform GPU/framebuffer code and text editor"
   homepage "https://forge.xulang.org"
-  version "0.3.6"
+  version "0.3.7"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/nouoxu/forge/releases/download/v0.3.6/forge-0.3.6-macos-arm64.tar.gz"
-      sha256 "ba121aa8a043603c06b2ab3a169afb07e46da65edc7ebecd0b79cfdb1265cba1"
+      url "https://github.com/nouoxu/forge/releases/download/v0.3.7/forge-0.3.7-macos-arm64.tar.gz"
+      sha256 "6a00a2e0979b13e363a3b4c9c02660613aba9ce9d74779288f4f0004265ad3ac"
     end
 
     on_intel do
-      url "https://github.com/nouoxu/forge/releases/download/v0.3.6/forge-0.3.6-macos-x64.tar.gz"
-      sha256 "a4c0ed6cd9da30ae4dbcc72542c8edf50b44e6886b237318e4255a9c3fa9935d"
+      url "https://github.com/nouoxu/forge/releases/download/v0.3.7/forge-0.3.7-macos-x64.tar.gz"
+      sha256 "d95eb45ef7c6b2d4fc070e6c7665f844aa8136460faa5f2c10fba96e8cc5cb2b"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/nouoxu/forge/releases/download/v0.3.6/forge-0.3.6-linux-arm64.tar.gz"
-      sha256 "7aa6990747d630bac63e8f12dde74480fa091554cee6e4e4ccfab25f86f0a70d"
+      url "https://github.com/nouoxu/forge/releases/download/v0.3.7/forge-0.3.7-linux-arm64.tar.gz"
+      sha256 "7866b92454560e4f520ac28e8e8a841eead53eb000cd061a4885e9e640ac869a"
     end
 
     on_intel do
-      url "https://github.com/nouoxu/forge/releases/download/v0.3.6/forge-0.3.6-linux-x64.tar.gz"
-      sha256 "290c0e48a83d6eb0d0516c56140d0452832b0da4937d7c0d17135619a53e7a05"
+      url "https://github.com/nouoxu/forge/releases/download/v0.3.7/forge-0.3.7-linux-x64.tar.gz"
+      sha256 "a6bdc90347c5795a1bda67970702968950cdf2430fb31f1b47904396b048f62f"
     end
   end
 
