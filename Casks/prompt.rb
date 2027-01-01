@@ -1,9 +1,9 @@
 cask "prompt" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.3.7"
-  sha256 arm:   "9a7f2392d7a0c71a41e53d9396cb24ec808af7963377d03a8d638ab5c6373051",
-         intel: "d6c3bccad0704ff83fcbad429097c483d952367bb6bbc3ea7f387cbdfa4cce6b"
+  version "0.3.9"
+  sha256 arm:   "a7389189e0f10e8945eb7e1310511598a85ca6cb80e2a80751312930a99f6ea3",
+         intel: "0f3e057496683979116ca3e5b2e35bf0136cecce935edf6c8f8deb8276752539"
 
   url "https://github.com/nouoxu/prompt/releases/download/v#{version}/Prompt-#{version}-macos-#{arch}.dmg"
   name "Prompt"
