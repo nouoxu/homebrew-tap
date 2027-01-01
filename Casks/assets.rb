@@ -2,8 +2,8 @@ cask "assets" do
   arch arm: "arm64", intel: "x64"
 
   version "0.1.0"
-  sha256 arm:   "84dfca8ee5495d44b26ee7fcd405129be647f036d0539378cbb9363c667ebbf1",
-         intel: "0000000000000000000000000000000000000000000000000000000000000000"
+  sha256 arm:   "6999b1414481a04738b2670dca150f5424e0bfc81e7fc768a28a766036d41061",
+         intel: "e6bb62d82b63f0e6c999428af64064270f2c888dafb887924690214717c74e90"
 
   url "https://github.com/nouoxu/assets/releases/download/v#{version}/Assets-#{version}-macos-#{arch}.dmg"
   name "Xu App Store"
