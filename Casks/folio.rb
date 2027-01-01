@@ -1,9 +1,9 @@
 cask "folio" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.1.0"
-  sha256 arm:   "ed4974263dc77e5ffb6b20a09e7794407cd71c0354ffee20a286b85bbf47cf66",
-         intel: "bec5112f11be5488e601df2c1a60fcd29855fac38a9d58075d48420e5c940782"
+  version "0.1.1"
+  sha256 arm:   "50f2e52a35947225ee503ebaf3b843a60b290ede878b00104193b1c180bedc02",
+         intel: "e1c43561365c0ba664992df6ead686bf00f3bc0d689b37749284470c93fff316"
 
   url "https://github.com/nouoxu/folio/releases/download/v#{version}/folio-#{version}-macos-#{arch}-app.tar.gz"
   name "Folio"

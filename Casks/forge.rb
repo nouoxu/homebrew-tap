@@ -1,9 +1,9 @@
 cask "forge" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.3.8"
-  sha256 arm:   "7aa29cfc263e6e6aed9dc8c4ffc6e1c178a30deaf4a970ac94c5cf12af791ac5",
-         intel: "9190ec83dadc8fb580bc17c9ced0e27f15e8a41926aac2712057d0df100c8b11"
+  version "0.3.10"
+  sha256 arm:   "c819ba882ed97c642d832663db7ad4dc8b265690ffd4b823e29b334dbb4e213e",
+         intel: "aacd34ee83d11ad59bbc941e43ea08fd7ffc7d71d510f1b9b1672939ed6a34dd"
 
   url "https://github.com/nouoxu/forge/releases/download/v#{version}/forge-#{version}-macos-#{arch}-app.tar.gz"
   name "Forge"

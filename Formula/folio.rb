@@ -4,32 +4,32 @@
 class Folio < Formula
   desc "Pure-Xu standalone file explorer with tags, structured search DSL, and FolioIdx v1 cache engine"
   homepage "https://folio.xulang.org"
-  version "0.1.0"
+  version "0.1.1"
   license "MIT"
 
   depends_on "nouoxu/tap/assets"
 
   on_macos do
     on_arm do
-      url "https://github.com/nouoxu/folio/releases/download/v0.1.0/folio-0.1.0-macos-arm64.tar.gz"
-      sha256 "2888533e705b95bd3bbb44843224947f91080101f960e75614de6ce30d6fa6c8"
+      url "https://github.com/nouoxu/folio/releases/download/v0.1.1/folio-0.1.1-macos-arm64.tar.gz"
+      sha256 "e04146bb71091612c9705c8c1e56a8eb1fe005d93318711d6a43863084ceae0c"
     end
 
     on_intel do
-      url "https://github.com/nouoxu/folio/releases/download/v0.1.0/folio-0.1.0-macos-x64.tar.gz"
-      sha256 "9b71468c9c66d8b01e042bc85f7c91117a160273f7d42066cb28fe977a9e448d"
+      url "https://github.com/nouoxu/folio/releases/download/v0.1.1/folio-0.1.1-macos-x64.tar.gz"
+      sha256 "1e37d907ac7f2e9ab6589972fc98bdbd4f9caff32aaccea1bc35bb81b6daa4b9"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/nouoxu/folio/releases/download/v0.1.0/folio-0.1.0-linux-arm64.tar.gz"
-      sha256 "31bec897ed9bb4a865ec15b867f4478e5a6685dd274fabcfd035026bbb268771"
+      url "https://github.com/nouoxu/folio/releases/download/v0.1.1/folio-0.1.1-linux-arm64.tar.gz"
+      sha256 "b73981a5d8e2a69589ab175607670ca428aab40c92c2520932405279d308b861"
     end
 
     on_intel do
-      url "https://github.com/nouoxu/folio/releases/download/v0.1.0/folio-0.1.0-linux-x64.tar.gz"
-      sha256 "0b84a54a68d0b052772129dfc19bfff493ce7bf32727b893a4726601dd5eef16"
+      url "https://github.com/nouoxu/folio/releases/download/v0.1.1/folio-0.1.1-linux-x64.tar.gz"
+      sha256 "557b66543c9f184fe3792d22d24a614b8774c4cb815f1a747171bf45ffbd7bb7"
     end
   end
 
