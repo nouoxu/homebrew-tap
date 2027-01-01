@@ -7,6 +7,8 @@ class Forge < Formula
   version "0.3.8"
   license "MIT"
 
+  depends_on "nouoxu/tap/assets"
+
   on_macos do
     on_arm do
       url "https://github.com/nouoxu/forge/releases/download/v0.3.8/forge-0.3.8-macos-arm64.tar.gz"

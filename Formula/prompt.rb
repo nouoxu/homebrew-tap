@@ -7,6 +7,8 @@ class Prompt < Formula
   version "0.3.9"
   license "MIT"
 
+  depends_on "nouoxu/tap/assets"
+
   on_macos do
     on_arm do
       url "https://github.com/nouoxu/prompt/releases/download/v0.3.9/prompt-0.3.9-macos-arm64.tar.gz"

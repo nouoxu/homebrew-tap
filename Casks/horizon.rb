@@ -10,6 +10,8 @@ cask "horizon" do
   desc "Pure-Xu cross-platform web browser engine and desktop app"
   homepage "https://horizon.xulang.org"
 
+  depends_on formula: "nouoxu/tap/assets"
+
   app "Horizon.app"
   binary "#{appdir}/Horizon.app/Contents/MacOS/horizon"
 

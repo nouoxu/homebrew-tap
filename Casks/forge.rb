@@ -10,6 +10,8 @@ cask "forge" do
   desc "Pure-Xu cross-platform GPU/framebuffer code and text editor"
   homepage "https://forge.xulang.org"
 
+  depends_on formula: "nouoxu/tap/assets"
+
   app "Forge.app"
   binary "#{appdir}/Forge.app/Contents/MacOS/forge"
 

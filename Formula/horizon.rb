@@ -7,6 +7,8 @@ class Horizon < Formula
   version "0.21.4"
   license "MIT"
 
+  depends_on "nouoxu/tap/assets"
+
   on_macos do
     on_arm do
       url "https://github.com/nouoxu/horizon/releases/download/v0.21.4/horizon-0.21.4-macos-arm64.tar.gz"
