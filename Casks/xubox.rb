@@ -1,9 +1,9 @@
 cask "xubox" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.3.7"
-  sha256 arm:   "3a6a9551215c4ac2aa10c18a9aa4c0c40fb6dbca0e75703dfdc9c39bfd3ba446",
-         intel: "4a59dd64f382abb19c7f40c81a8e1d3a0927ea067266c226077474faf3e65289"
+  version "0.3.9"
+  sha256 arm:   "f14a34cfd1644e7985bffe889cb1c9d1cb614b6e8b3acf10d739e4e1d0ae42ed",
+         intel: "1e1427a2253c0bcb733c73b65bdc31fefcb89559e3930268aeed32cf95f1457d"
 
   url "https://github.com/nouoxu/xubox/releases/download/v#{version}/XuBox-#{version}-macos-#{arch}-app.tar.gz"
   name "XuBox"

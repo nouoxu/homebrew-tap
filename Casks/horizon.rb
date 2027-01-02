@@ -1,9 +1,9 @@
 cask "horizon" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.21.5"
-  sha256 arm:   "d782b385fd108c301f5f4e020b11bd880ddd0faa62117b2e40718d71b836e116",
-         intel: "af4fdc8a49290d9ceed630f02dedea2cfd03462ce05c8d7fa905264eab6e8d83"
+  version "0.26.2"
+  sha256 arm:   "0784f8ec3ac6e26be42c7414f73af143134096f49aa3c618bf24bfc6793711e3",
+         intel: "91e73e9bd86236780742db92a3c7d447bfc1179d012fe5666ba9a75d244fd17f"
 
   url "https://github.com/nouoxu/horizon/releases/download/v#{version}/horizon-#{version}-macos-#{arch}-app.tar.gz"
   name "Horizon"
