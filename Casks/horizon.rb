@@ -1,16 +1,14 @@
 cask "horizon" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.26.2"
-  sha256 arm:   "0784f8ec3ac6e26be42c7414f73af143134096f49aa3c618bf24bfc6793711e3",
-         intel: "91e73e9bd86236780742db92a3c7d447bfc1179d012fe5666ba9a75d244fd17f"
+  version "0.26.3"
+  sha256 arm:   "9c38ba01667e873e675b947e461e165f48e203a88e87edf09ecb02651e58d898",
+         intel: "a2b7475c8629101a141f2623697ae3e2cb3137fb55af7db544a2af4a75a8a0db"
 
   url "https://github.com/nouoxu/horizon/releases/download/v#{version}/horizon-#{version}-macos-#{arch}-app.tar.gz"
   name "Horizon"
   desc "Pure-Xu cross-platform web browser engine and desktop app"
   homepage "https://horizon.xulang.org"
-
-  depends_on formula: "nouoxu/tap/assets"
 
   app "Horizon.app"
   binary "#{appdir}/Horizon.app/Contents/MacOS/horizon"

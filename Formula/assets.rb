@@ -4,9 +4,9 @@
 class Assets < Formula
   desc "Shared fonts, skins, lookup tables, unified system config, App Store & brand assets for Xu ecosystem apps"
   homepage "https://assets.xulang.org"
-  url "https://github.com/nouoxu/assets/releases/download/v0.1.4/assets-0.1.4.tar.gz"
-  version "0.1.4"
-  sha256 "94fbe5b566496ae2e9ed6838434dadcb0dd3a3cf2b079268cc3f8e73a36069d1"
+  url "https://github.com/nouoxu/assets/releases/download/v0.1.5/assets-0.1.5.tar.gz"
+  version "0.1.5"
+  sha256 "0fde59344b46384adbe912ad49620aeb967999a72b0e17731c063e6530bb8f03"
   license "MIT"
 
   def install

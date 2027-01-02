@@ -4,32 +4,30 @@
 class Horizon < Formula
   desc "Pure-Xu cross-platform web browser engine and desktop app"
   homepage "https://horizon.xulang.org"
-  version "0.26.2"
+  version "0.26.3"
   license "MIT"
-
-  depends_on "nouoxu/tap/assets"
 
   on_macos do
     on_arm do
-      url "https://github.com/nouoxu/horizon/releases/download/v0.26.2/horizon-0.26.2-macos-arm64.tar.gz"
-      sha256 "65ad21658f78a4138efa11a5446fdeb171a1cefd9ee734acf83379c1073acdc9"
+      url "https://github.com/nouoxu/horizon/releases/download/v0.26.3/horizon-0.26.3-macos-arm64.tar.gz"
+      sha256 "7fdf7847c303f6be49e76dae30ba5a48992d09f957f0c60ef08d9b209a87f262"
     end
 
     on_intel do
-      url "https://github.com/nouoxu/horizon/releases/download/v0.26.2/horizon-0.26.2-macos-x64.tar.gz"
-      sha256 "5cb64221476695c03979b26ad3e4867dc8c414017892e2ec970646e05a9fc2ab"
+      url "https://github.com/nouoxu/horizon/releases/download/v0.26.3/horizon-0.26.3-macos-x64.tar.gz"
+      sha256 "aee6d64576e1a930e2ff31cd8da413d1ae5baeef09331d702154691f59cdf09b"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/nouoxu/horizon/releases/download/v0.26.2/horizon-0.26.2-linux-arm64.tar.gz"
-      sha256 "e20d65949d4659ab1b3e8094a0abfda07b8c7d86a4d4689babc56c43b44f87bc"
+      url "https://github.com/nouoxu/horizon/releases/download/v0.26.3/horizon-0.26.3-linux-arm64.tar.gz"
+      sha256 "f05925ef7b1fd264a87b35e9c00d99ced390f5fc8498f30fcf33aab6b0e83743"
     end
 
     on_intel do
-      url "https://github.com/nouoxu/horizon/releases/download/v0.26.2/horizon-0.26.2-linux-x64.tar.gz"
-      sha256 "bad55b12d179f5d72bdc31c78c6c457d4a8aca3070248c7371ddbb3e6cf02037"
+      url "https://github.com/nouoxu/horizon/releases/download/v0.26.3/horizon-0.26.3-linux-x64.tar.gz"
+      sha256 "7fb035a9bda56ec41a793e38333f437bb42edf9f18d401fe98f7ae7b99d5c7e4"
     end
   end
 
